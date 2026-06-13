@@ -1,0 +1,101 @@
+# Python
+# Ignore raw data files
+/data/
+*.csv
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+Dist/
+build/
+*.manifest
+*.spec
+*.cover
+*.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.coveragerc
+*.log
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+*.env
+*.venv
+
+# Secrets / environment files
+.env
+*.env
+
+# Jupyter notebooks (if any)
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / editor folders
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.next/
+out/
+.next/
+dist/
+.tmp/
+.cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+# PyInstaller
+*.manifest
+*.spec
+
+# SQLite / database files (if you keep a local copy)
+*.db
+*.sqlite3
+
+# PyCharm / VS Code specific
+*.iml
+*.idea/
+*.vscode/
+
+# Media assets generated during experiments (keep them out of source)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+
+# Personal notes / scratch files
+scratch/

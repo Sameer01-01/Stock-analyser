@@ -1,0 +1,32 @@
+stages:
+  data_collection:
+    cmd: python data_collection/collect_all_stocks.py
+    deps:
+      - data_collection/collect_all_stocks.py
+    outs:
+      - data/raw/prices/
+      - data/raw/fundamentals/
+
+  feature_engineering:
+    cmd: python feature_engineering/build_features.py
+    deps:
+      - data/raw/prices/
+      - feature_engineering/build_features.py
+    outs:
+      - data/processed/features.parquet
+
+  train_xgboost:
+    cmd: python training/train_xgboost.py
+    deps:
+      - data/processed/features.parquet
+      - training/train_xgboost.py
+    outs:
+      - models/xgboost/
+
+  train_lstm:
+    cmd: python training/train_lstm.py
+    deps:
+      - data/processed/features.parquet
+      - training/train_lstm.py
+    outs:
+      - models/lstm/
